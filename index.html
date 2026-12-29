@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isaac Stat Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>Isaac <span>stats</span></h1>
+      <div id="runinfo" class="runinfo"></div>
+      <button id="undo" class="ghost" disabled>Undo</button>
+      <button id="newrun" class="ghost" title="Start a fresh run manually (the log also resets on a new seed)">New run</button>
+    </header>
+    <div id="banner"></div>
+    <main class="grid">
+      <section class="col stats-col">
+        <div id="stats"></div>
+        <div id="health"></div>
+      </section>
+      <section class="col">
+        <div class="panel add">
+          <div class="add-head">
+            <h2>Add</h2>
+            <div class="filters" id="filters">
+              <button data-filter="all" class="on">All</button>
+              <button data-filter="item">Items</button>
+              <button data-filter="pill">Pills</button>
+              <button data-filter="card">Cards</button>
+              <button data-filter="trinket">Trinkets</button>
+            </div>
+          </div>
+          <input id="search" autocomplete="off" spellcheck="false" placeholder="Search by name or item #   ( / to focus )" />
+          <ul id="results" class="results"></ul>
+        </div>
+        <div id="inventory"></div>
+      </section>
+    </main>
+    <section id="collection" class="collection"></section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

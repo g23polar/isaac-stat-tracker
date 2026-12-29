@@ -1,0 +1,27 @@
+/* In-game overlay: transparent page, text readable over any room. */
+:root {
+  --ink: #ffffff;
+  --good: #8be075;
+  --bad: #ff7a6e;
+  --gold: #ffd35a;
+  --hand: 'Patrick Hand', 'Comic Sans MS', cursive;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+}
+html, body { margin: 0; background: transparent; overflow: hidden; }
+#overlay {
+  display: inline-flex; flex-direction: column; gap: 2px; padding: 8px 10px;
+  color: var(--ink); font: 700 20px/1.25 var(--mono);
+  /* dark outline + soft shadow instead of a panel, so nothing of the game is covered */
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 6px rgba(0, 0, 0, 0.9);
+  user-select: none;
+}
+.row { display: flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.label { width: 58px; font: 400 15px/1 var(--hand); letter-spacing: 0.04em; opacity: 0.85; }
+.value { min-width: 56px; }
+.delta { font-size: 15px; animation: fade 3s ease-out forwards; }
+.delta.up { color: var(--good); }
+.delta.down { color: var(--bad); }
+.tags { display: flex; flex-direction: column; gap: 1px; margin-top: 4px; font: 400 15px/1.2 var(--hand); }
+.tag.hot { color: var(--gold); }
+.tag.off { opacity: 0.6; }
+@keyframes fade { 0%, 70% { opacity: 1; } 100% { opacity: 0; } }

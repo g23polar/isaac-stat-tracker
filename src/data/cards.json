@@ -1,0 +1,340 @@
+[
+ {
+  "name": "O - The Fool",
+  "pickup": "",
+  "desc": [
+   "Teleports the player to the first room of the current floor."
+  ],
+  "id": 1
+ },
+ {
+  "name": "I - The Magician",
+  "pickup": "",
+  "desc": [
+   "For the current room, tears now have the Spoon Bender effect, which allows them to curve towards enemies and gives them a purрle appearance."
+  ],
+  "id": 2
+ },
+ {
+  "name": "II - The High Priestess",
+  "pickup": "",
+  "desc": [
+   "Summons Mom's foot which will stomp on a random enemy in the current room, dealing 300 damage.",
+   "If no enemies are in the current room, the foot will target Isaac (and do damage if it hits), however it can be used to break rocks."
+  ],
+  "id": 3
+ },
+ {
+  "name": "III - The Empress",
+  "pickup": "",
+  "desc": [
+   "Gives the player the Whore of Babylon effect for the current room, increasing damage and speed."
+  ],
+  "id": 4
+ },
+ {
+  "name": "IV - The Emperor",
+  "pickup": "",
+  "desc": [
+   "Teleports the player to the Boss room on the current floor."
+  ],
+  "id": 5
+ },
+ {
+  "name": "V - The Hierophant",
+  "pickup": "",
+  "desc": [
+   "Spawns 2 Soul hearts on the floor."
+  ],
+  "id": 6
+ },
+ {
+  "name": "VI - The Lovers",
+  "pickup": "",
+  "desc": [
+   "Spawns 2 red hearts on the floor."
+  ],
+  "id": 7
+ },
+ {
+  "name": "VII - The Chariot",
+  "pickup": "",
+  "desc": [
+   "Grants the same effect as 'My Little Unicorn', which makes Isaac invincible and deal 40 contact damage to enemies per hit."
+  ],
+  "id": 8
+ },
+ {
+  "name": "VIII - Justice",
+  "pickup": "",
+  "desc": [
+   "Spawns 1 bomb, 1 key, 1 coin, 1 heart, which can be random variants of each."
+  ],
+  "id": 9
+ },
+ {
+  "name": "IX - The Hermit",
+  "pickup": "",
+  "desc": [
+   "Teleports the player to the Shop.",
+   "On or below the Womb, this acts as a random teleport, since there are no shops on those floors."
+  ],
+  "id": 10
+ },
+ {
+  "name": "X - Wheel of Fortune",
+  "pickup": "",
+  "desc": [
+   "Spawns a Slot Machine or a Fortune Machine."
+  ],
+  "id": 11
+ },
+ {
+  "name": "XI - Strength",
+  "pickup": "",
+  "desc": [
+   "Gives the player the Magic Mushroom effect, which increasing size and all stats by 1 for the current room.",
+   "If you use the Strength card with 12 heart containers, it will take you down to 11 when you leave the room."
+  ],
+  "id": 12
+ },
+ {
+  "name": "XII - The Hanged Man",
+  "pickup": "",
+  "desc": [
+   "Gives the player the flying effect for the current room, allowing the player to fly over obstacles in the room.",
+   "This card is useless if you have any item which allows you to permanently fly."
+  ],
+  "id": 13
+ },
+ {
+  "name": "XIII - Death",
+  "pickup": "",
+  "desc": [
+   "Deals 40 damage to all enemies in the room in a similar style to the Necronomicon."
+  ],
+  "id": 14
+ },
+ {
+  "name": "XIV - Temperance",
+  "pickup": "",
+  "desc": [
+   "Spawns a Blood Donation Machine."
+  ],
+  "id": 15
+ },
+ {
+  "name": "XV - The Devil",
+  "pickup": "",
+  "desc": [
+   "Gives the Book of Belial effect for the current room, increasing damage."
+  ],
+  "id": 16
+ },
+ {
+  "name": "XVI - The Tower",
+  "pickup": "",
+  "desc": [
+   "Spawns some troll bombs at random locations in the current room.",
+   "Each bomb deals 60 damage (normal bomb damage."
+  ],
+  "id": 17
+ },
+ {
+  "name": "XVII - The Stars",
+  "pickup": "",
+  "desc": [
+   "Teleports the player to the Item Room.",
+   "On or below the Womb, this acts as a random teleport, since there are no item rooms on those floors."
+  ],
+  "id": 18
+ },
+ {
+  "name": "XVIII - The Moon",
+  "pickup": "",
+  "desc": [
+   "Teleports the player to the Secret Room."
+  ],
+  "id": 19
+ },
+ {
+  "name": "XIX - The Sun",
+  "pickup": "",
+  "desc": [
+   "A card with three uses: A full heal, deals 100 damage to all enemies in the current room and reveals the entire map for the current floor (Treasure Map + The Compass)."
+  ],
+  "id": 20
+ },
+ {
+  "name": "XX - Judgement",
+  "pickup": "",
+  "desc": [
+   "Spawns a beggar.",
+   "Has a chance to be a demon beggar.",
+   "Killing a Devil Beggar, Key Master, or Shell Game Beggar gives you an increased chance of finding Angel rooms instead of Devil rooms. See the dedicated Devil room page for more details."
+  ],
+  "id": 21
+ },
+ {
+  "name": "XXI - The World",
+  "pickup": "",
+  "desc": [
+   "Reveals the entire map and shows the icons for every room which has one.",
+   "This is completely useless if you currently have both the Treasure Map and The Compass."
+  ],
+  "id": 22
+ },
+ {
+  "name": "2 of Spades",
+  "pickup": "",
+  "desc": [
+   "Doubles the number of keys you have.",
+   "If you have no keys, it gives you two."
+  ],
+  "id": 23
+ },
+ {
+  "name": "2 of Clubs",
+  "pickup": "",
+  "desc": [
+   "Doubles the number of Bombs you have.",
+   "If you have no bombs, it gives you two."
+  ],
+  "id": 24
+ },
+ {
+  "name": "2 of Hearts",
+  "pickup": "",
+  "desc": [
+   "Doubles your current red hearts up to full health.",
+   "This card is useless for the Bluе Baby."
+  ],
+  "id": 25
+ },
+ {
+  "name": "2 of Diamonds",
+  "pickup": "",
+  "desc": [
+   "Doubles the number of coins you have.",
+   "If you have no coins, it gives you two."
+  ],
+  "id": 26
+ },
+ {
+  "name": "Chaos Card",
+  "pickup": "",
+  "desc": [
+   "A card which can be thrown as a projectile directly infront of Isaac, instantly killing anything it hits.",
+   "...Yes that includes every boss in the game!",
+   "If thrown at a multi-phase boss like Satan, it will only kill that particular phase of the boss.",
+   "Will destroy rocks and poop in its path."
+  ],
+  "id": 27
+ },
+ {
+  "name": "Credit Card",
+  "pickup": "",
+  "desc": [
+   "When used, removes the price tag from all items in the current shop or devil deal, making everything free.",
+   "The effect of the Credit Card only lasts for the current room."
+  ],
+  "id": 28
+ },
+ {
+  "name": "Rules Card",
+  "pickup": "",
+  "desc": [
+   "Displays a random cryptic message on the screen similar to the fortune machine ones. One of the following messages may show:",
+   "\"Rooms may yield more than you expect\"",
+   "\"Some doors require a blessing. Carry them with you\"",
+   "\"The walls will harden over time. Time is the essence\""
+  ],
+  "id": 29
+ },
+ {
+  "name": "Card Against Humanity",
+  "pickup": "",
+  "desc": [
+   "When used, fills the entire room with poop!"
+  ],
+  "id": 30
+ },
+ {
+  "name": "Suicide King",
+  "pickup": "",
+  "desc": [
+   "When used, instantly kills you and spawns 10 pickup on the floor.",
+   "Each of the 10 things spawned can be any type of consumable or sometimes a pedestal item (up to a maximum of 3 pedestal items).",
+   "Any pedestal item created by Suicide King will be related to the room where it was used, meaning that using it in the Angel room will spawn Angel room items."
+  ],
+  "id": 31
+ },
+ {
+  "name": "Rune of Algiz",
+  "pickup": "",
+  "desc": [
+   "When used, gives you an invincibility effect which lasts for 30 seconds (much longer than normal invincibility effects)."
+  ],
+  "id": 32
+ },
+ {
+  "name": "Rune of Ansuz",
+  "pickup": "",
+  "desc": [
+   "When used, reveals the entire map including all the secret room locations and other icon rooms."
+  ],
+  "id": 33
+ },
+ {
+  "name": "Rune of Berkano",
+  "pickup": "",
+  "desc": [
+   "Summons 3 blue friendly spiders and 3 blue flies."
+  ],
+  "id": 34
+ },
+ {
+  "name": "Rune of Dagaz",
+  "pickup": "",
+  "desc": [
+   "Removes the curse which is in effect on the current floor.",
+   "Can also cure the effect of the Amnesia pill.",
+   "+1 Soul Heart."
+  ],
+  "id": 35
+ },
+ {
+  "name": "Rune of Ehwaz",
+  "pickup": "",
+  "desc": [
+   "Creates a trapdoor on the floor (Same effect as We Need To Go Deeper)."
+  ],
+  "id": 36
+ },
+ {
+  "name": "Rune of Hagalaz",
+  "pickup": "",
+  "desc": [
+   "When used, this rune will destroy all breakable objects in the current room, such as poop, rocks and skulls."
+  ],
+  "id": 37
+ },
+ {
+  "name": "Rune of Jera",
+  "pickup": "",
+  "desc": [
+   "When used this rune will double all pickups on the floor in the room.",
+   "Creates copies of pickups, even if you haven't purchased them yet.",
+   "Can be used to double the number of golden item chests in the first room of the final Chest floor."
+  ],
+  "id": 38
+ },
+ {
+  "name": "Rune of Perthro",
+  "pickup": "",
+  "desc": [
+   "Rerolls all pedestal items in the current room (One time use of the D6)."
+  ],
+  "id": 39
+ }
+]

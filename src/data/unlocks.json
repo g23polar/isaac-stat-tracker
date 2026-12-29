@@ -1,0 +1,1366 @@
+{
+ "1": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "2": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "3": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "4": {
+  "pool": "Item Room, Gold Chest",
+  "unlock": ""
+ },
+ "5": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "6": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "7": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "8": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "9": {
+  "pool": "None (Arcade shell game only)",
+  "unlock": ""
+ },
+ "10": {
+  "pool": "Item Room, Key Beggar",
+  "unlock": ""
+ },
+ "11": {
+  "pool": "Secret Room",
+  "unlock": ""
+ },
+ "12": {
+  "pool": "Item Room, Boss Room, Mushrooms",
+  "unlock": ""
+ },
+ "13": {
+  "pool": "Item Room, Demon Beggar, Lust Miniboss",
+  "unlock": ""
+ },
+ "14": {
+  "pool": "Item Room, Boss Room, Demon Beggar",
+  "unlock": ""
+ },
+ "15": {
+  "pool": "Item Room, Boss Room, Gluttony Miniboss",
+  "unlock": ""
+ },
+ "16": {
+  "pool": "Secret Room",
+  "unlock": ""
+ },
+ "17": {
+  "pool": "Secret Room",
+  "unlock": ""
+ },
+ "18": {
+  "pool": "None (Arcade machine only)",
+  "unlock": ""
+ },
+ "19": {
+  "pool": "Item Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "20": {
+  "pool": "Secret Room",
+  "unlock": "beating Mom's Heart 3 times"
+ },
+ "21": {
+  "pool": "Shop, Beggar",
+  "unlock": ""
+ },
+ "22": {
+  "pool": "Boss Room, Challenge Room, Beggar",
+  "unlock": ""
+ },
+ "23": {
+  "pool": "Boss Room, Beggar, Challenge Room",
+  "unlock": ""
+ },
+ "24": {
+  "pool": "Boss Room, Beggar, Challenge Room",
+  "unlock": ""
+ },
+ "25": {
+  "pool": "Boss Room, Challenge Room, Beggar",
+  "unlock": ""
+ },
+ "26": {
+  "pool": "Boss Room, Beggar, Challenge Room",
+  "unlock": ""
+ },
+ "27": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "28": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "29": {
+  "pool": "Boss Room, Challenge Room",
+  "unlock": ""
+ },
+ "30": {
+  "pool": "Boss Room, Challenge Room",
+  "unlock": ""
+ },
+ "31": {
+  "pool": "Boss Room, Challenge Room",
+  "unlock": ""
+ },
+ "32": {
+  "pool": "Boss Room",
+  "unlock": "beating Mom's Heart 4 times"
+ },
+ "33": {
+  "pool": "Shop, Library, Angel Room",
+  "unlock": ""
+ },
+ "34": {
+  "pool": "Library, Devil Room",
+  "unlock": ""
+ },
+ "35": {
+  "pool": "Library, Secret Room, Devil Room",
+  "unlock": "using 4 XIII - Death cards"
+ },
+ "36": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "37": {
+  "pool": "Item Room, Wrath Miniboss, Bomb Beggar",
+  "unlock": ""
+ },
+ "38": {
+  "pool": "Gold Chest",
+  "unlock": ""
+ },
+ "39": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "40": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "41": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "42": {
+  "pool": "Item Room, Gold Chest, Sloth Miniboss",
+  "unlock": ""
+ },
+ "44": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "45": {
+  "pool": "Item Room, Super Lust Miniboss",
+  "unlock": ""
+ },
+ "46": {
+  "pool": "Item Room, Beggar",
+  "unlock": ""
+ },
+ "47": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "48": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "49": {
+  "pool": "Item Room, Envy Miniboss, Super Envy Miniboss",
+  "unlock": ""
+ },
+ "50": {
+  "pool": "Gold Chest, Steven Boss",
+  "unlock": "beating the Basement 40 times and defeating the Steven boss"
+ },
+ "51": {
+  "pool": "Boss Room, Curse Room, Devil Room",
+  "unlock": ""
+ },
+ "52": {
+  "pool": "Item Room",
+  "unlock": "beating Mom's Heart 9 times"
+ },
+ "53": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "54": {
+  "pool": "Shop, Beggar",
+  "unlock": ""
+ },
+ "55": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "56": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "57": {
+  "pool": "Item Room, Key Beggar",
+  "unlock": ""
+ },
+ "58": {
+  "pool": "Item Room, Library",
+  "unlock": ""
+ },
+ "60": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "62": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "63": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "64": {
+  "pool": "Shop, Greed Miniboss, Shopkeeper",
+  "unlock": ""
+ },
+ "65": {
+  "pool": "Item Room, Library, Pride Miniboss",
+  "unlock": ""
+ },
+ "66": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "67": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "68": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "69": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "70": {
+  "pool": "Boss Room, Demon Beggar",
+  "unlock": ""
+ },
+ "71": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "72": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "73": {
+  "pool": "None (Horsemen boss only)",
+  "unlock": "beating Mom for the first time"
+ },
+ "74": {
+  "pool": "Item Room, Secret Room, Super Greed Miniboss",
+  "unlock": "beating Mom's Heart 8 times"
+ },
+ "75": {
+  "pool": "Item Room, Shop",
+  "unlock": ""
+ },
+ "76": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "77": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "78": {
+  "pool": "Item Room, Library",
+  "unlock": "beating one of the horsemen bosses for the first time"
+ },
+ "79": {
+  "pool": "Curse Room, Devil Room",
+  "unlock": ""
+ },
+ "80": {
+  "pool": "Devil Room, Curse Room",
+  "unlock": ""
+ },
+ "81": {
+  "pool": "Devil Room, Curse Room, Red Chest, Super Pride Miniboss",
+  "unlock": ""
+ },
+ "82": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "83": {
+  "pool": "Devil Room",
+  "unlock": "beating the Boss Rush with Azazel"
+ },
+ "84": {
+  "pool": "Secret Room, Devil Room",
+  "unlock": ""
+ },
+ "85": {
+  "pool": "Item Room, Shop",
+  "unlock": ""
+ },
+ "86": {
+  "pool": "Item Room",
+  "unlock": "beating the Basement II for the first time"
+ },
+ "87": {
+  "pool": "Item Room",
+  "unlock": "beating Lokii for the first time"
+ },
+ "88": {
+  "pool": "Item Room",
+  "unlock": "beating the Caves II for the first time"
+ },
+ "89": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "90": {
+  "pool": "None (Tinted rock only)",
+  "unlock": "destroying 100 tinted rocks"
+ },
+ "91": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "92": {
+  "pool": "Item Room, Boss Room, pink, plaster, sticker",
+  "unlock": "making a Super Bandage Girl"
+ },
+ "93": {
+  "pool": "Item Room",
+  "unlock": "visiting 10 arcades"
+ },
+ "94": {
+  "pool": "Item Room, Secret Room",
+  "unlock": "beating Isaac with Cain"
+ },
+ "95": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "96": {
+  "pool": "Item Room, C.H.A.D. Boss",
+  "unlock": "beating the Caves 30 times and defeating C.H.A.D"
+ },
+ "97": {
+  "pool": "Item Room, Library, Devil Room",
+  "unlock": "beating each of the Seven Sins once"
+ },
+ "98": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating the Isaac boss with Maggy"
+ },
+ "99": {
+  "pool": "Item Room, Gish Boss",
+  "unlock": "beating the Depths 20 times and killing the Gish boss"
+ },
+ "100": {
+  "pool": "Item Room, Steven Boss",
+  "unlock": "killing the Steven boss for the first time"
+ },
+ "101": {
+  "pool": "Item Room, Boss Room, Angel Room",
+  "unlock": "killing Mom (Mom's Foot or Mom's Heart) using The Bible"
+ },
+ "102": {
+  "pool": "Item Room, Shop, Challenge Room, Beggar, Demon Beggar",
+  "unlock": ""
+ },
+ "103": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "104": {
+  "pool": "Item Room",
+  "unlock": "collecting two of the following items: Bob's Rotten Head, Dead Cat, Cricket's Head, Tammy's Head"
+ },
+ "105": {
+  "pool": "Item Room",
+  "unlock": "defeating the Isaac boss with Blue Baby"
+ },
+ "106": {
+  "pool": "Item Room, Secret Room, Super Wrath Miniboss",
+  "unlock": "destroying 10 tinted rocks"
+ },
+ "107": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "108": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "109": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "110": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": "collecting 3 'Mom' items in one playthrough"
+ },
+ "111": {
+  "pool": "Item Room, Beggar",
+  "unlock": ""
+ },
+ "112": {
+  "pool": "Angel Room",
+  "unlock": "beating Satan with Maggy"
+ },
+ "113": {
+  "pool": "Item Room, Devil Room",
+  "unlock": "beating the Dark Room with Azazel"
+ },
+ "114": {
+  "pool": "Item Room, Devil Room, Challenge Room",
+  "unlock": "beating Satan with Isaac"
+ },
+ "115": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "116": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "117": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "118": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "119": {
+  "pool": "None (Blood Donation machine only)",
+  "unlock": "playing the Blood Donation machine 30 times"
+ },
+ "120": {
+  "pool": "Item Room, Secret Room, brown, purple, grey, gray",
+  "unlock": ""
+ },
+ "121": {
+  "pool": "Item Room, Secret Room",
+  "unlock": ""
+ },
+ "122": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "123": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "124": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "125": {
+  "pool": "Item Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "126": {
+  "pool": "Devil Room",
+  "unlock": "beating Satan with Eve"
+ },
+ "127": {
+  "pool": "Item Room, Secret Room",
+  "unlock": "beating Satan with Blue Baby"
+ },
+ "128": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "129": {
+  "pool": "Item Room, Super Gluttony Miniboss",
+  "unlock": ""
+ },
+ "130": {
+  "pool": "None (Headless horseman only)",
+  "unlock": ""
+ },
+ "131": {
+  "pool": "Item Room, Secret Room, Bomb Beggar",
+  "unlock": "beating Satan with Cain"
+ },
+ "132": {
+  "pool": "None (Krampus only)",
+  "unlock": ""
+ },
+ "133": {
+  "pool": "Devil Room, Curse Room, Red Chest",
+  "unlock": ""
+ },
+ "134": {
+  "pool": "Devil Room, Curse Room, Red Chest",
+  "unlock": ""
+ },
+ "135": {
+  "pool": "None (Blood donation machine only)",
+  "unlock": ""
+ },
+ "136": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "137": {
+  "pool": "Item Room, Shop",
+  "unlock": ""
+ },
+ "138": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "139": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "140": {
+  "pool": "Item Room, Super Sloth Miniboss, Bomb Beggar",
+  "unlock": ""
+ },
+ "141": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "142": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "143": {
+  "pool": "Item Room, Boss Room, Demon Beggar",
+  "unlock": ""
+ },
+ "144": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "145": {
+  "pool": "Devil Room, Curse Room, Red Chest, Gold Chest",
+  "unlock": ""
+ },
+ "146": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "147": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "148": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "149": {
+  "pool": "Item Room",
+  "unlock": "beating Mom's Heart 6 times"
+ },
+ "150": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "151": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "152": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "153": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "154": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "155": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "156": {
+  "pool": "Shop, Angel Room",
+  "unlock": ""
+ },
+ "157": {
+  "pool": "Item Room",
+  "unlock": "beating the Isaac boss with Samson"
+ },
+ "158": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "159": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "160": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "161": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "162": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating the Chest with Maggy"
+ },
+ "163": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "164": {
+  "pool": "Shop",
+  "unlock": "donating 900 coins to the Shop"
+ },
+ "165": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "166": {
+  "pool": "Item Room",
+  "unlock": "beating the Chest with Isaac"
+ },
+ "167": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "168": {
+  "pool": "Item Room",
+  "unlock": "beating Challenge #19 (The Family Man)"
+ },
+ "169": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "170": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "171": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "172": {
+  "pool": "Item Room, Devil Room",
+  "unlock": "beating the Chest with Eve"
+ },
+ "173": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "174": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "175": {
+  "pool": "Item Room, Key Beggar",
+  "unlock": "collecting both Key Pieces #1 & #2 for the first time"
+ },
+ "176": {
+  "pool": "Item Room, Boss Room",
+  "unlock": ""
+ },
+ "177": {
+  "pool": "Shop, Beggar",
+  "unlock": ""
+ },
+ "178": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "179": {
+  "pool": "Gold Chest",
+  "unlock": "beating the Chest with Blue Baby"
+ },
+ "180": {
+  "pool": "Item Room, Beggar",
+  "unlock": ""
+ },
+ "181": {
+  "pool": "None (Conquest boss only)",
+  "unlock": ""
+ },
+ "182": {
+  "pool": "Angel Room",
+  "unlock": ""
+ },
+ "183": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "184": {
+  "pool": "Angel Room",
+  "unlock": ""
+ },
+ "185": {
+  "pool": "Angel Room",
+  "unlock": ""
+ },
+ "186": {
+  "pool": "Item Room",
+  "unlock": "beating Satan with Samson"
+ },
+ "187": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "188": {
+  "pool": "Item Room, Gold Chest",
+  "unlock": "beating the Dark Room with Cain"
+ },
+ "189": {
+  "pool": "Item Room",
+  "unlock": "beating Challenge #14 (It's in the Cards)"
+ },
+ "190": {
+  "pool": "Item Room, Secret Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "191": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "192": {
+  "pool": "Item Room, Library",
+  "unlock": ""
+ },
+ "193": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "194": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "195": {
+  "pool": "Shop, Boss Room, Challenge Room, Beggar, Demon Beggar",
+  "unlock": ""
+ },
+ "196": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "197": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "198": {
+  "pool": "Boss Room, Challenge Room",
+  "unlock": ""
+ },
+ "199": {
+  "pool": "Shop, Challenge Room, Key Beggar",
+  "unlock": ""
+ },
+ "200": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "201": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "202": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "203": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "204": {
+  "pool": "Shop, Beggar",
+  "unlock": ""
+ },
+ "205": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "206": {
+  "pool": "Item Room",
+  "unlock": "beating the Isaac boss with Judas"
+ },
+ "207": {
+  "pool": "None (Horsemen boss only)",
+  "unlock": ""
+ },
+ "208": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "209": {
+  "pool": "Item Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "210": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "211": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "212": {
+  "pool": "Devil Room, Curse Room, Red Chest",
+  "unlock": ""
+ },
+ "213": {
+  "pool": "Item Room, Secret Room",
+  "unlock": ""
+ },
+ "214": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "215": {
+  "pool": "Devil Room, Curse Room, Red Chest, Golden Chest",
+  "unlock": ""
+ },
+ "216": {
+  "pool": "Devil Room, Curse Room, Demon Beggar",
+  "unlock": ""
+ },
+ "217": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "218": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "219": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "220": {
+  "pool": "Item Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "221": {
+  "pool": "Item Room, Greed Mode Item Room",
+  "unlock": "beating Mom's heart 2 times"
+ },
+ "222": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "223": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "224": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "225": {
+  "pool": "Item Room, Devil Room, Curse Room, Demon Beggar",
+  "unlock": ""
+ },
+ "226": {
+  "pool": "Secret Room",
+  "unlock": ""
+ },
+ "227": {
+  "pool": "Item Room, Shop",
+  "unlock": ""
+ },
+ "228": {
+  "pool": "Item Room, Challenge Room",
+  "unlock": ""
+ },
+ "229": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "230": {
+  "pool": "Devil Room",
+  "unlock": "beating the Chest with Azazel"
+ },
+ "231": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "232": {
+  "pool": "Shop",
+  "unlock": "donating 999 pennies to the Shop"
+ },
+ "233": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "234": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "236": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "237": {
+  "pool": "Item Room, Devil Room",
+  "unlock": "beating Challenge #17 (Waka Waka)"
+ },
+ "238": {
+  "pool": "None (Angel statue only)",
+  "unlock": ""
+ },
+ "239": {
+  "pool": "None (Angel statue only)",
+  "unlock": ""
+ },
+ "240": {
+  "pool": "Item Room, Boss Room, Demon Beggar",
+  "unlock": "beating Mom's Heart 7 times"
+ },
+ "241": {
+  "pool": "Devil Room, Curse Room, Demon Beggar",
+  "unlock": ""
+ },
+ "242": {
+  "pool": "Item Room, Gold Chest, Secret Room",
+  "unlock": ""
+ },
+ "243": {
+  "pool": "Angel Room",
+  "unlock": ""
+ },
+ "244": {
+  "pool": "Item Room",
+  "unlock": "beating Challenge #18 (The Host)"
+ },
+ "245": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "246": {
+  "pool": "Shop, Beggar, Key Beggar",
+  "unlock": "donating 10 pennies to the Shop"
+ },
+ "247": {
+  "pool": "Shop, Key Beggar",
+  "unlock": ""
+ },
+ "248": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "249": {
+  "pool": "Shop",
+  "unlock": "donating 50 pennies to the Shop"
+ },
+ "250": {
+  "pool": "Shop, Bomb Beggar",
+  "unlock": ""
+ },
+ "251": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "252": {
+  "pool": "Shop",
+  "unlock": "picking up 2 of the following items: Roid Rage, The Virus, Growth Hormones, Experimental Treatment or Speed Ball"
+ },
+ "253": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "254": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "255": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "256": {
+  "pool": "Item Room, Bomb Beggar",
+  "unlock": ""
+ },
+ "257": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "258": {
+  "pool": "Secret Room",
+  "unlock": "beating Boss Rush with Lazarus"
+ },
+ "259": {
+  "pool": "Devil Room",
+  "unlock": ""
+ },
+ "260": {
+  "pool": "Shop, Curse Room",
+  "unlock": "donating 150 pennies to the Shop"
+ },
+ "261": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "262": {
+  "pool": "Devil Room, Demon Beggar, Secret Room",
+  "unlock": ""
+ },
+ "264": {
+  "pool": "Item Room, Key Beggar",
+  "unlock": ""
+ },
+ "265": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "266": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "267": {
+  "pool": "Item Room",
+  "unlock": "beating Challenge #16 (Computer Savvy)"
+ },
+ "268": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "269": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "270": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "271": {
+  "pool": "Item Room, Beggar, Secret Room",
+  "unlock": "beating the Dark Room with Eden"
+ },
+ "272": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "273": {
+  "pool": "Item Room, Gold Chest",
+  "unlock": ""
+ },
+ "274": {
+  "pool": "Item Room, Key Beggar",
+  "unlock": ""
+ },
+ "275": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "276": {
+  "pool": "Item Room",
+  "unlock": "beating the Isaac boss with The Lost"
+ },
+ "277": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "278": {
+  "pool": "Item Room, Devil Room",
+  "unlock": ""
+ },
+ "279": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "280": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "281": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "282": {
+  "pool": "Item Room, Library",
+  "unlock": ""
+ },
+ "283": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with The Lost"
+ },
+ "284": {
+  "pool": "Item Room",
+  "unlock": "blowing up 30 slot machines"
+ },
+ "285": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "286": {
+  "pool": "Item Room, Shop, Secret Room",
+  "unlock": "beating the Isaac boss with Eden"
+ },
+ "287": {
+  "pool": "Item Room, Library, Secret Room",
+  "unlock": "beating Satan with Eden"
+ },
+ "288": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "289": {
+  "pool": "Shop",
+  "unlock": "donating 400 pennies to the Shop"
+ },
+ "290": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "291": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "292": {
+  "pool": "Item Room, Library, Devil Room",
+  "unlock": "beating the Isaac boss with Azazel"
+ },
+ "293": {
+  "pool": "None (Krampus only)",
+  "unlock": "beating Krampus (Krampus is unlocked by taking 20 devil deal items)"
+ },
+ "294": {
+  "pool": "Item Room, Beggar",
+  "unlock": "destroying 100 poops"
+ },
+ "295": {
+  "pool": "Item Room, Shop",
+  "unlock": ""
+ },
+ "296": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "297": {
+  "pool": "Shop, Red Chest",
+  "unlock": "beating the Dark Room with Lazarus"
+ },
+ "298": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "299": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "300": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "301": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "302": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "303": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "304": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "305": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "306": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "307": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "308": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "309": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "310": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with Eve"
+ },
+ "311": {
+  "pool": "Item Room, Devil Room",
+  "unlock": "beating Boss Rush with Judas"
+ },
+ "312": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with Maggy"
+ },
+ "313": {
+  "pool": "Item Room, Angel Room",
+  "unlock": ""
+ },
+ "314": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "315": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "316": {
+  "pool": "Item Room, Secret Room",
+  "unlock": ""
+ },
+ "317": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "318": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "319": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with Cain"
+ },
+ "320": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with Blue Baby"
+ },
+ "321": {
+  "pool": "Item Room, Secret Room",
+  "unlock": "beating Boss Rush with Samson"
+ },
+ "322": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "323": {
+  "pool": "Item Room",
+  "unlock": "beating the Isaac boss with Isaac"
+ },
+ "324": {
+  "pool": "Item Room",
+  "unlock": "beating Boss Rush with Eden"
+ },
+ "325": {
+  "pool": "Item Room",
+  "unlock": "dying 100 times"
+ },
+ "326": {
+  "pool": "Angel Room",
+  "unlock": ""
+ },
+ "327": {
+  "pool": "None (Mom's foot boss only)",
+  "unlock": "beating Isaac in the Cathedral 5 times"
+ },
+ "328": {
+  "pool": "None (Mom's foot boss only)",
+  "unlock": "beating Satan in Sheol 5 times"
+ },
+ "329": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "330": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "331": {
+  "pool": "Angel Room",
+  "unlock": "beating all bosses and completing all post-it note marks in hard mode with The Lost character"
+ },
+ "332": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating the Isaac boss with Lazarus"
+ },
+ "333": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating Satan with The Lost"
+ },
+ "334": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating the Chest with The Lost"
+ },
+ "335": {
+  "pool": "Item Room, Angel Room",
+  "unlock": "beating Dark Room with The Lost"
+ },
+ "336": {
+  "pool": "Item Room",
+  "unlock": ""
+ },
+ "337": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "338": {
+  "pool": "Shop",
+  "unlock": ""
+ },
+ "339": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "340": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "341": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "342": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "343": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "344": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "345": {
+  "pool": "Boss Room",
+  "unlock": ""
+ },
+ "346": {
+  "pool": "Boss Room",
+  "unlock": ""
+ }
+}

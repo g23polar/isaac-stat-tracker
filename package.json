@@ -1,0 +1,21 @@
+{
+  "name": "isaac-stat-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "overlay:build": "mkdir -p .data && swiftc -O overlay/main.swift -o .data/overlay",
+    "overlay": "([ .data/overlay -nt overlay/main.swift ] || npm run overlay:build) && \"$PWD/.data/overlay\"",
+    "dev:no-overlay": "ISAAC_OVERLAY=0 vite"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "^4.1.11"
+  }
+}
